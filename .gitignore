@@ -1,0 +1,130 @@
+# .gitignore for a .NET + Angular full-stack app
+
+# Visual Studio / .NET
+.vs/
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+*.sln.ide
+*.suo
+*.userprefs
+*.ide
+*.cache
+*.obj/
+*.bin/
+*.log
+build/
+publish/
+*.dbmdl
+
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# Rider
+.idea/
+*.sln.iml
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# node / npm
+node_modules/
+pnpm-lock.yaml
+yarn.lock
+package-lock.json
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Angular
+dist/
+.angular/
+
+# env files
+.env
+.env.*
+
+# ASP.NET temporary files
+*.vspscc
+*_i.c
+*_p.c
+*_h.h
+*.ilk
+*.meta
+*.obj
+*.iobj
+*.pch
+*.pdb
+*.ipdb
+*.pgc
+*.pgd
+ReleaseLog.txt
+*.cachefile
+
+# Visual Studio Code
+.vscode/
+
+# Logs
+*.log
+
+# Generated files
+*.g.cs
+*.g.i.cs
+*.generated.cs
+
+# Resharper
+_ReSharper.*
+*.DotSettings.user
+
+# NuGet
+*.nupkg
+# The packages folder can be ignored because of Package Restore
+**/packages/*
+# except build/, which is used as an MSBuild target
+!**/packages/build/
+# Uncomment if necessary however generally it will be regenerated when needed
+#!**/packages/repositories.config
+
+# JetBrains Rider
+.idea/
+
+# IIS Express
+/.vs/
+
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Maven
+target/
+
+# Others
+*.pid
+*.seed
+
+# Ignore VS telemetry
+*.vsp
+
+# Keep track of secrets
+*.pem
+*.pfx
+
+# Ignore compiled python files (if any)
+__pycache__/
+*.py[cod]
+
+# Ignore logs and temp
+*.tmp
+*.temp
+
+# Ignore upload assets
+BugTrackerAPI/wwwroot/uploads/
+
+# .NET build output 
+**/bin/
+**/obj/
