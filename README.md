@@ -305,10 +305,4 @@ CreatedDate               UploadedDate
 
 ---
 
-## 📝 License
 
-This project was built as a college course project.
-
----
-
-> Built with ❤️ using .NET 8 + Angular 17
